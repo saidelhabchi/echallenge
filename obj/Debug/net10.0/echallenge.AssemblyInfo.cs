@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("echallenge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+45218341821bdb0ffbc1d51101c3814e37914c12")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83311d6ea1b51fac17647f1d963bbdbe957f2e06")]
 [assembly: System.Reflection.AssemblyProductAttribute("echallenge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("echallenge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

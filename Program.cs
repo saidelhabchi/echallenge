@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            var result = Result.getAllowedRequests(new List<int> { 1, 1, 1, 2, 2, 2 }, new List<int> { 1, 10, 20, 30, 40, 50 }, 2);
+            Console.WriteLine(string.Join(", ", result));
         }
     }
 }
